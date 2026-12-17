@@ -1,0 +1,267 @@
+{
+  "name": "EVERY WORD RED",
+  "description": "Near-black Revenge theme with red text overrides throughout the interface.",
+  "authors": [
+    {
+      "name": "ChatGPT",
+      "id": "0"
+    }
+  ],
+  "semanticColors": {
+    "TEXT_NORMAL": [
+      "#FF0000",
+      "#FF0000",
+      "#FF0000"
+    ],
+    "TEXT_DEFAULT": [
+      "#FF0000",
+      "#FF0000",
+      "#FF0000"
+    ],
+    "TEXT_MUTED": [
+      "#FF0000",
+      "#FF0000",
+      "#FF0000"
+    ],
+    "TEXT_LINK": [
+      "#FF0000",
+      "#FF0000",
+      "#FF0000"
+    ],
+    "TEXT_DANGER": [
+      "#FF0000",
+      "#FF0000",
+      "#FF0000"
+    ],
+    "TEXT_WARNING": [
+      "#FF0000",
+      "#FF0000",
+      "#FF0000"
+    ],
+    "TEXT_POSITIVE": [
+      "#FF0000",
+      "#FF0000",
+      "#FF0000"
+    ],
+    "TEXT_BRAND": [
+      "#FF0000",
+      "#FF0000",
+      "#FF0000"
+    ],
+    "TEXT_INVERTED": [
+      "#FF0000",
+      "#FF0000",
+      "#FF0000"
+    ],
+    "TEXT_DISABLED": [
+      "#FF0000",
+      "#FF0000",
+      "#FF0000"
+    ],
+    "TEXT_FEEDBACK": [
+      "#FF0000",
+      "#FF0000",
+      "#FF0000"
+    ],
+    "TEXT_PRIMARY": [
+      "#FF0000",
+      "#FF0000",
+      "#FF0000"
+    ],
+    "TEXT_SECONDARY": [
+      "#FF0000",
+      "#FF0000",
+      "#FF0000"
+    ],
+    "TEXT_TERTIARY": [
+      "#FF0000",
+      "#FF0000",
+      "#FF0000"
+    ],
+    "HEADER_PRIMARY": [
+      "#FF0000",
+      "#FF0000",
+      "#FF0000"
+    ],
+    "HEADER_SECONDARY": [
+      "#FF0000",
+      "#FF0000",
+      "#FF0000"
+    ],
+    "INTERACTIVE_NORMAL": [
+      "#FF0000",
+      "#FF0000",
+      "#FF0000"
+    ],
+    "INTERACTIVE_HOVER": [
+      "#FF0000",
+      "#FF0000",
+      "#FF0000"
+    ],
+    "INTERACTIVE_ACTIVE": [
+      "#FF0000",
+      "#FF0000",
+      "#FF0000"
+    ],
+    "INTERACTIVE_MUTED": [
+      "#FF0000",
+      "#FF0000",
+      "#FF0000"
+    ],
+    "CHANNELS_DEFAULT": [
+      "#FF0000",
+      "#FF0000",
+      "#FF0000"
+    ],
+    "CHANNEL_ICON": [
+      "#FF0000",
+      "#FF0000",
+      "#FF0000"
+    ],
+    "CHANNEL_TEXT_AREA_PLACEHOLDER": [
+      "#FF0000",
+      "#FF0000",
+      "#FF0000"
+    ],
+    "CHANNELTEXTAREA_PLACEHOLDER": [
+      "#FF0000",
+      "#FF0000",
+      "#FF0000"
+    ],
+    "MUTED_TEXT": [
+      "#FF0000",
+      "#FF0000",
+      "#FF0000"
+    ],
+    "MENTION_FOREGROUND": [
+      "#FF0000",
+      "#FF0000",
+      "#FF0000"
+    ],
+    "MESSAGE_AUTHOR": [
+      "#FF0000",
+      "#FF0000",
+      "#FF0000"
+    ],
+    "MESSAGE_CONTENT": [
+      "#FF0000",
+      "#FF0000",
+      "#FF0000"
+    ],
+    "TIMESTAMP": [
+      "#FF0000",
+      "#FF0000",
+      "#FF0000"
+    ],
+    "CHAT_TEXT": [
+      "#FF0000",
+      "#FF0000",
+      "#FF0000"
+    ],
+    "CHAT_BACKGROUND": [
+      "#020000",
+      "#020000",
+      "#020000"
+    ],
+    "BACKGROUND_PRIMARY": [
+      "#080000",
+      "#080000",
+      "#020000"
+    ],
+    "BACKGROUND_SECONDARY": [
+      "#020000",
+      "#020000",
+      "#020000"
+    ],
+    "BACKGROUND_TERTIARY": [
+      "#120000",
+      "#120000",
+      "#020000"
+    ],
+    "BACKGROUND_FLOATING": [
+      "#080000",
+      "#080000",
+      "#020000"
+    ],
+    "BACKGROUND_MENTIONED": [
+      "#33000066",
+      "#33000066",
+      "#33000066"
+    ],
+    "BACKGROUND_MENTIONED_HOVER": [
+      "#44000080",
+      "#44000080",
+      "#44000080"
+    ],
+    "BACKGROUND_MESSAGE_HOVER": [
+      "#1A0000",
+      "#1A0000",
+      "#1A0000"
+    ],
+    "BACKGROUND_ACCENT": [
+      "#260000",
+      "#260000",
+      "#260000"
+    ],
+    "CHANNELTEXTAREA_BACKGROUND": [
+      "#080000",
+      "#080000",
+      "#020000"
+    ],
+    "SPOILER_HIDDEN_BACKGROUND": [
+      "#260000",
+      "#260000",
+      "#260000"
+    ],
+    "SPOILER_REVEALED_BACKGROUND": [
+      "#120000",
+      "#120000",
+      "#120000"
+    ],
+    "SCROLLBAR_THIN_THUMB": [
+      "#660000",
+      "#660000",
+      "#660000"
+    ],
+    "SCROLLBAR_AUTO_THUMB": [
+      "#660000",
+      "#660000",
+      "#660000"
+    ],
+    "SCROLLBAR_THIN_TRACK": [
+      "#020000",
+      "#020000",
+      "#020000"
+    ],
+    "SCROLLBAR_AUTO_TRACK": [
+      "#020000",
+      "#020000",
+      "#020000"
+    ]
+  },
+  "rawColors": {
+    "WHITE_500": "#FF0000",
+    "BLACK_500": "#000000",
+    "PRIMARY_100": "#FFCCCC",
+    "PRIMARY_200": "#FF9999",
+    "PRIMARY_300": "#FF6666",
+    "PRIMARY_360": "#FF3333",
+    "PRIMARY_400": "#FF0000",
+    "PRIMARY_500": "#CC0000",
+    "PRIMARY_600": "#990000",
+    "PRIMARY_630": "#660000",
+    "PRIMARY_660": "#440000",
+    "PRIMARY_700": "#220000",
+    "PRIMARY_800": "#080000",
+    "BRAND_260": "#FF0000",
+    "BRAND_360": "#FF0000",
+    "BRAND_500": "#FF0000",
+    "BRAND_560": "#FF0000",
+    "RED_400": "#FF0000",
+    "RED_500": "#FF0000",
+    "RED_600": "#CC0000",
+    "GREEN_360": "#FF0000",
+    "YELLOW_300": "#FF0000"
+  },
+  "spec": 2
+}
